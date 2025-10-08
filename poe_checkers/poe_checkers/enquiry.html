@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry - Checkers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->  
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="_images/FreshMartLogo.PNG" alt="Checkers Logo"> 
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="enquiry.html">Enquiry</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Page Title and Introduction -->
+            <h2>Make an Enquiry</h2>
+            <p>Have questions about our products or services? Fill out the form below and our team will get back to you as soon as possible.</p>
+            
+            <!-- Enquiry Form Section -->
+            <div class="contact-form">
+                <div id="formStatus" class="form-status"></div>
+                <form id="enquiryForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="enquiryType">Enquiry Type</label>
+                        <select id="enquiryType" name="enquiryType" required>
+                            <option value="">Select an option</option>
+                            <option value="product">Product Information</option>
+                            <option value="service">Service Information</option>
+                            <option value="delivery">Delivery Enquiry</option>
+                            <option value="account">Account Issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Submit Enquiry</button>
+                </form>
+            </div>
+            
+            <!-- Frequently Asked Questions (FAQ) Section -->
+            <div style="margin-top: 3rem;">
+                <h3>Frequently Asked Questions</h3>
+                <div class="faq">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item active">
+                        <h4 class="faq-question">
+                            How do I place an order for delivery?
+                            <i class="fas fa-chevron-down"></i>
+                        </h4>
+                        <p>You can place an order for delivery through our Checkers Sixty60 app, available on iOS and Android. Simply download the app, browse products, and schedule your delivery.</p>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item">
+                        <h4 class="faq-question">
+                            What are your delivery hours?
+                            <i class="fas fa-chevron-down"></i>
+                        </h4>
+                        <p>We deliver from 8:00 AM to 8:00 PM, seven days a week. You can choose a delivery slot that works best for you during the checkout process.</p>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item">
+                        <h4 class="faq-question">
+                            How can I join the Xtra Savings program?
+                            <i class="fas fa-chevron-down"></i>
+                        </h4>
+                        <p>You can join the Xtra Savings program by visiting any Checkers store and filling out an application form, or you can register online through our website.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Checkers Sixty60</a></li>
+                        <li><a href="services.html">Xtra Savings</a></li>
+                        <li><a href="services.html">Online Shopping</a></li>
+                        <li><a href="services.html">Money Market</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                <ul>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="returns.html">Returns Policy</a></li>
+                    <li><a href="cookies.html">Cookie Policy</a></li>
+                </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <p>Subscribe to our newsletter for the latest updates and special offers.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" required style="padding: 0.8rem; width: 100%; margin-bottom: 0.5rem; border-radius: 5px; border: 1px solid #ddd;">
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/checkerssa/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/checkers_sa/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/checkerssa/with_replies" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/company/checkers/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 FreshMart. All rights reserved. A division of Shoprite Holdings Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Page-specific Scripts -->
+    <script>
+        // Wait for the DOM to be fully loaded before running scripts
+        document.addEventListener('DOMContentLoaded', function() {
+            // --- Mobile Menu Toggle ---
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mainNav = document.getElementById('mainNav');
+            
+            // Add a click event listener to the mobile menu button
+            mobileMenuBtn.addEventListener('click', function() {
+                // Toggle the 'show' class on the main navigation to display or hide it
+                mainNav.classList.toggle('show');
+            });
+            
+            // --- Enquiry Form Submission ---
+            const enquiryForm = document.getElementById('enquiryForm');
+            const formStatus = document.getElementById('formStatus');
+
+            if (enquiryForm && formStatus) {
+                enquiryForm.addEventListener('submit', function(e) {
+                    // Prevent the default form submission which would reload the page
+                    e.preventDefault();
+                    
+                    // Display a "sending" message
+                    formStatus.textContent = 'Submitting your enquiry...';
+                    formStatus.className = 'form-status';
+
+                    // Simulate form submission
+                    setTimeout(() => {
+                        // Show a success message
+                        formStatus.textContent = 'Thank you for your enquiry! We will get back to you soon.';
+                        formStatus.className = 'form-status success';
+                        // Reset the form fields
+                        enquiryForm.reset();
+                    }, 1500);
+                });
+            }
+
+            // --- FAQ Accordion Functionality ---
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                if (question) {
+                    question.addEventListener('click', () => {
+                        // Check if the clicked item is already active
+                        const wasActive = item.classList.contains('active');
+
+                        // Deactivate all items first for a classic accordion feel
+                        faqItems.forEach(i => i.classList.remove('active'));
+
+                        // If the clicked item was not active, activate it
+                        if (!wasActive) {
+                            item.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
